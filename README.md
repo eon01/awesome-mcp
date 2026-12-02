@@ -187,7 +187,7 @@ Note: Only add developers' tools, frameworks, and resources that are relevant to
 - [mcpgate](https://mcpgate.de) - a self-hosted gateway with PII pseudonymization, layered YAML policy hooks, and first-party integrations. BSL 1.1, free for small teams.
 - [Metorial](https://metorial.com) - connects agents to external tools over MCP, with enterprise observability and scaling.
 - [Zuplo](https://zuplo.com/features/ai-gateway) - an AI gateway with self-serve federation, hierarchical cost controls, guardrails, and semantic caching.
-- [MintMCP](https://mintmcp.com) - an enterprise gateway with one-click deploys, OAuth and SSO, monitoring, and real-time security guardrails.
+- [Mintive (formerly MintMCP)](https://mintive.com) - an enterprise gateway with one-click deploys, OAuth and SSO, monitoring, and real-time security guardrails.
 - [Ventil AI](https://ventil.ai) - agent-native connectivity across a business's tools.
 - [PolicyLayer](https://policylayer.com) - a hosted gateway that enforces deterministic rules on every tool call, outside the model's reasoning loop.
 - [Rube](https://rube.composio.dev) - Composio's MCP server linking AI tools to 500+ apps such as Gmail, Slack, GitHub, and Notion.
